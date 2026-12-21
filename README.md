@@ -18,7 +18,7 @@ L'app si prova **gratis per 7 giorni** dal primo collegamento all'auto, con tutt
 
 - Intasamento DPF, avanzamento della rigenerazione, temperatura DPF, km dall'ultima rigenerazione, numero di rigenerazioni, pressione differenziale
 - Avviso con suono e notifica a inizio e fine rigenerazione, promemoria ogni 5 minuti, avviso se spegni il motore durante la rigenerazione
-- Schermata dedicata su Android Auto in **6 stili a scelta** (Uconnect, Sportiva carbonio, Numeri grandi e gli sportivi Corsa, Volante F1, Livrea); gli avvisi compaiono anche sopra Maps
+- Schermata dedicata su Android Auto in **6 stili a scelta** (Uconnect, Sportiva carbonio, Numeri grandi e gli sportivi Corsa, Volante F1, Livrea); gli avvisi compaiono anche sopra Maps; con il tasto in alto passi anche alle pagine Cruscotto, DPF e Diagnosi
 - **Personalizza**: 6 tipi di quadrante (Tonale, con lancetta, Classico, LED, Anello, Mezzaluna), colore e spessore dell'avanzamento, 8 sfondi o una tua foto
 - **La tua auto**: carichi una foto della tua auto e l'app toglie lo sfondo da sola
 - Storico delle rigenerazioni: data, durata, grafico della temperatura, km tra una e l'altra, quelle interrotte
